@@ -60,11 +60,11 @@ Watch the 3 minutes video [here](https://youtu.be/NCzbua9R_eE).
 
 #### The problem
 
-The original problem solved by Abie is the lack of funding for activists’ initiatives on the ground: could we imagine a contract that would allow activists to withdraw the money they need and use it to take relevant actions on the ground? Also, how could we possibly leverage the inclusiveness of the blockchain and concentrate the value to one single and potentially global objective?
+The original problem solved by Abie is the lack of funding for meaningful initiatives on the ground: could we imagine a contract that would allow activists to withdraw the money they need and use it to take relevant actions? Also, how could we possibly leverage the inclusiveness of the blockchain and concentrate the value to one single and potentially global objective?
 
 #### The logic
 
-This main goal is hardcoded in each contract. Each DAO has its own official Ethereum address that is verifiable. Anyone can advertise this address and call for donations. If previous initiatives are convincing enough, people are willing to give a bit of value. On the other side, anyone can submit a proposal that fits the main goal. The requested amount is transferred only if the community finds it relevant and votes for it. 
+This main goal is hardcoded in each contract. Each DAO has its own official Ethereum address that is verifiable. Anyone can advertise this address and call for donations. If previous initiatives are convincing enough, people are more willing to give a bit of value. On the other side, anyone can submit a proposal that fits the main goal. The requested amount is transferred only if the community finds it relevant and votes for it. 
 
 ## To do
 
