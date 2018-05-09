@@ -1,4 +1,4 @@
-## Test Abie
+## Test with Truffle
 
 ```
 truffle migrate
@@ -13,7 +13,7 @@ truffle test
 * The 2 members vote for this proposal
 * The beneficiary takes his 10 ETH
 
-## Test Abie with Remix
+## Test with Remix
 
 You can watch the 3 minutes video [here](https://youtu.be/NCzbua9R_eE). 
 
