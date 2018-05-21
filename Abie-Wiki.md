@@ -1,9 +1,30 @@
-## Test with Truffle
+## Test
 
 ```
 truffle migrate
 truffle test
 ```
+
+## Run
+
+```
+npm i
+npm start
+```
+
+There's a issue that needs to be fixed in [Proposal.js](https://github.com/AbieFund/abie/blob/master/src/app/Proposal.js).
+
+## Ropsten
+
+On [May-10-2018 01:58:02 PM +UTC](https://ropsten.etherscan.io/tx/0x76220369843ec5e7d612ccf3c2f07452e135ca606bf7a89e30b8b3e577a5774c), Abie has run as expected on Ropsten network.
+
+It is deployed at [0xf03003f0f1ca38b8d26b8be44469aba51f31d9f3](https://ropsten.etherscan.io/address/0xf03003f0f1ca38b8d26b8be44469aba51f31d9f3). It has 2 members and holds 1 ETH.
+
+## Main net 
+
+On June 13th 2018 12:00:00 PM UTC, the team will deploy Abie Tiger on Ethereum main net. To show that the system is resistant to Sybil attacks, we will make a 10 ETH donation to this contract, vote a few proposals, add 10 more ETH. One month later, the funds will be transferred back to the donor.
+
+We will measure both the relevancy and participation rates.
 
 ## Scenario Alpha
 
@@ -63,10 +84,6 @@ The team is reachable via [Abie IRC chan](https://riot.im/app/#/room/#abie:matri
 
 This is the current to-do list: 
 
-* [Add the `statementOfIntent` input at deployment](https://github.com/AbieFund/abie/projects/1#card-9604673)
-* [Add the `name` input at deployment](https://github.com/AbieFund/abie/projects/1#card-9604684)
-* [Test setDelegate() in abie.js ](https://github.com/AbieFund/abie/projects/1#card-9604692)
-* [Test askForMembership() in abie.js ](https://github.com/AbieFund/abie/projects/1#card-9604696)
 * [Deploy a DAO to main net, donate 10 ETH and call for attacks](https://github.com/AbieFund/abie/projects/1#card-9604705)
 * [Measure the participation and relevancy rates](https://github.com/AbieFund/abie/projects/1#card-9604708)
 * [Create an explorer](https://github.com/AbieFund/abie/projects/1#card-9604722)
