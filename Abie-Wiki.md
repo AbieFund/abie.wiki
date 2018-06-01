@@ -22,9 +22,15 @@ It is deployed at [0xf03003f0f1ca38b8d26b8be44469aba51f31d9f3](https://ropsten.e
 
 ## Main net 
 
-On June 13th 2018 12:00:00 PM UTC, the team will deploy Abie Tiger on Ethereum main net. To show that the system is resistant to Sybil attacks, we will make a 10 ETH donation to this contract, vote a few proposals, add 10 more ETH. One month later, the funds will be transferred back to the donor.
+On June 13th 2018 12:00:00 PM UTC, the team will deploy Abie Tiger on Ethereum main net. To show that the system is resistant to Sybil attacks, we will make a 10 ETH donation to this contract, vote a few proposals, add 10 more ETH. Six months later, 9 ETH will be transferred back to the donors, leaving 1 ETH to the tigers. 
 
-We will measure both the relevancy and participation rates.
+## Actual costs of essential functions
+
+* Vote : 0.000206674 Ether ($0.03)
+* Deploy: 0.002352561 Ether ($1.34)
+* Submit proposal: 0.000206674 Ether ($0.18)
+
+(based on Etherscan « Actual Tx Cost/Fee » @ 1 ETH = $570)
 
 ## Scenario Alpha
 
