@@ -17,7 +17,7 @@ You deploy and use this contract at your own risks. Before the deployment you sh
 * Select the network you want to deploy
 * Fill the `Deploy` field with: 
 
-`"0x4162696520446576","0x57652077616e7420746f207465737420416269652e",["<your addr>","<your friend's addr>","0x24cfc8f7ff347c158e6f06c37e94525892b4df44","0xeefb9234302128259d46ed9e223fbc48b5edb5d1"]`
+`"0x4162696520446576","0x57652077616e7420746f207465737420416269652e",["<your addr>","<another addr>","0x24cfc8f7ff347c158e6f06c37e94525892b4df44","0xeefb9234302128259d46ed9e223fbc48b5edb5d1"]`
 
 Congrats! Your contract is deployed, you can interact with it.
 
@@ -36,22 +36,21 @@ You can watch the 3 minutes video [here](https://youtu.be/NCzbua9R_eE).
 
 ## Contrib
 
-Check the project [board](https://github.com/AbieFund/abie/projects/1) and [issues](https://github.com/AbieFund/abie/issues) (see the attached [Gitcoin issues](https://gitcoin.co/issue/AbieFund/abie/7/534)) or the [Trello board](https://trello.com/b/rsZKEFIm/abie).
-Come say hi on [Riot](https://riot.im/app/#/room/#abie:matrix.org)!
+Check the project [board](https://github.com/AbieFund/abie/projects/1) and [issues](https://github.com/AbieFund/abie/issues) (see the attached [Gitcoin issues](https://gitcoin.co/issue/AbieFund/abie/7/534)) or the [Trello board](https://trello.com/b/rsZKEFIm/abie). 
+If you need anything, we're on [Riot](https://riot.im/app/#/room/#abie:matrix.org)!
 
 Here's the current to-do list:
 
-* Deploy to mainnet
-* Call for attacks to stress test a contract loaded with real value (check out the [announcement draft](https://docs.google.com/document/d/1FNEwrUI-j81jd1CcCtNI4ucnWxHeu77rywquUT6pRfk/edit?usp=sharing) under edit)
-* Improve the detailed presentation of the voting system and logic ([see draft](https://docs.google.com/document/d/1nRYZDFvJ3BosTDjYJJxd_lJjdKV2WcFfUatPfrycaCk/edit))
+* Deploy Abie Dev and Abie Sting on Mainnet
+* Accompany groups in the proposal submission process
 
-#### _In vivo_ test methodology
+#### How to accompany a forming DAO?
 
-1. Contact as many orgs focusing on the same topic
-2. Find 15 persons ready to install Metamask and assume a right to vote
-3. Deploy on mainnet
-4. Fund 5 simple proposals
-5. Call for donations on the basis of previous successes
+1. Help them choose a sounding name.
+2. Write the statement of intent with them.
+3. Make sur the first members seem roughly legit in respect to the objective.
+4. Review their first proposal containing the types of projects to be funded.
+5. Frame the 5 first proposals.
 
 ## Kovan
 
@@ -60,6 +59,10 @@ The latest version is deployed at [0x7f041abd5e84667b540370229b20a8fd4cdb8b09](h
 ### Ropsten
 
 On [May-10-2018 01:58:02 PM +UTC](https://ropsten.etherscan.io/tx/0x76220369843ec5e7d612ccf3c2f07452e135ca606bf7a89e30b8b3e577a5774c), Abie has run as expected on Ropsten network.
+
+### Slides
+
+[Abie, un système de vote on-chain](https://slides.com/julienbrg/abie)[French]
 
 ### Archive
 
